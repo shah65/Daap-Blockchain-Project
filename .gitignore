@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+build/
+dist/
+coverage/
+coverage.json
+typechain-types/
+**/frontend/build/
+**/frontend/.env.local
+**/frontend/node_modules/
+hardhat-files-.*
